@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Raihan Amar Ma'ruf | Portfolio</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Portfolio Muhammad Raihan Amar Ma'ruf — Front-End Developer yang fokus pada HTML, CSS, JavaScript, Tailwind CSS, dan integrasi frontend dengan Laravel.">
+  <meta name="author" content="Muhammad Raihan Amar Ma'ruf">
+
+  <!-- Open Graph (preview saat link dibagikan di WhatsApp/Instagram/LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhammad Raihan Amar Ma'ruf | Portfolio">
+  <meta property="og:description" content="Front-End Developer yang fokus pada HTML, CSS, JavaScript, Tailwind CSS, dan integrasi frontend dengan Laravel.">
+  <meta property="og:image" content="og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HERO SECTION ===== -->
+  <header class="hero">
+    <nav class="navbar">
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#about" data-nav-link>About</a></li>
+          <li><a href="#skills" data-nav-link>Skills</a></li>
+          <li><a href="#projects" data-nav-link>Projects</a></li>
+          <li><a href="#contact" data-nav-link>Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Ganti tema terang/gelap">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Halo, perkenalkan saya</p>
+      <h1 class="hero-name">Muhammad Raihan<br>Amar Ma'ruf</h1>
+      <p class="hero-role">
+        <span id="typing-text"></span><span class="typing-cursor">|</span>
+      </p>
+      <a href="#projects" class="btn-primary">Lihat Project Saya</a>
+    </div>
+  </header>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about">
+    <div class="section-inner">
+      <p class="section-eyebrow">// About</p>
+
+      <div class="about-grid">
+        <div class="about-avatar">
+          <img src="foto profil.jpeg" alt="Foto Muhammad Raihan Amar Ma'ruf" class="avatar-placeholder">
+        </div>
+
+        <div class="about-text">
+          <h2>Mengenal Saya Lebih Dekat</h2>
+          <p>
+          Halo! Saya Amar, mahasiswa Teknik Informatika yang sedang membangun karier di bidang Web Development. Saya memiliki fokus pada pengembangan front-end dan telah menggunakan HTML, CSS, JavaScript, Tailwind CSS, serta Vite dalam berbagai project.
+          Saya juga memiliki pengalaman melakukan slicing desain dari Figma dan mengintegrasikan frontend dengan Laravel. Salah satu project yang saya kerjakan adalah Delta Store, sebuah website e-commerce yang menjadi bagian dari proses belajar sekaligus portfolio saya.
+          Saya percaya bahwa kemampuan programming berkembang melalui praktik. Karena itu, saya terus belajar dengan membangun project, menghadapi berbagai masalah, dan mencari solusi untuk menghasilkan website yang lebih baik.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="skills">
+    <div class="section-inner">
+      <p class="section-eyebrow">// Skills</p>
+      <h2 class="section-title">Yang Sedang Saya Pelajari</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-tag">HTML</span>
+          <p>Menyusun struktur halaman web dengan semantic tag yang rapi dan mudah diakses.</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-tag">CSS</span>
+          <p>Styling layout responsif menggunakan Flexbox &amp; Grid, termasuk desain untuk mobile.</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-tag">JavaScript</span>
+          <p>Menambahkan interaktivitas dasar seperti manipulasi DOM dan event handling.</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-tag">Figma</span>
+          <p>Melakukan slicing desain dari Figma menjadi kode HTML &amp; CSS yang presisi.</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-tag">Laravel</span>
+          <p>Mengintegrasikan frontend dengan backend Laravel, termasuk routing &amp; data dinamis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="projects">
+    <div class="section-inner">
+      <p class="section-eyebrow">// Projects</p>
+      <h2 class="section-title">Project yang Pernah Saya Buat</h2>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-thumb project-thumb--image">
+            <img src="delta-store-screenshot.png" alt="Tampilan halaman utama website Delta Store">
+          </div>
+          <div class="project-body">
+            <h3>Delta Store</h3>
+            <p>
+              Website e-commerce full-stack yang dibangun dengan Laravel, dengan fokus pada pengembangan antarmuka, responsive design, katalog produk, dan integrasi frontend 
+              dengan sistem backend untuk proses pemesanan layanan digital dan top-up game.
+            </p>
+            <div class="project-tags">
+              <span>Laravel</span>
+              <span>PHP</span>
+              <span>MySQL</span>
+              <span>E-Commerce</span>
+            </div>
+            <a href="https://github.com/raihanamar0810/Delta-Store" target="_blank" rel="noopener noreferrer" class="project-link">
+              Lihat Repo GitHub &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+  <div class="project-thumb project-thumb--image">
+    <img src="wheaterforecast.netlify.app_.png" alt="Tampilan halaman utama website Weather Forecast">
+  </div>
+  <div class="project-body">
+    <h3>Weather Forecast</h3>
+    <p>
+      Aplikasi cuaca yang menampilkan cuaca saat ini, prakiraan 5 hari, dan prakiraan per jam untuk kota mana pun. Dilengkapi autocomplete, pilihan lokasi saat nama kota ambigu, tombol "Lokasi saya", tautan yang bisa dibagikan, serta tampilan yang berubah mengikuti cuaca dan waktu
+    </p>
+    <div class="project-tags">
+      <span>JavaScript</span>
+      <span>Tailwind CSS</span>
+      <span>Vite</span>
+      <span>Open-Meteo API</span>
+      <span>Canvas API</span>
+      <span>Geolocation API</span>
+      <span>localStorage</span>
+    </div>
+    <a href="https://github.com/raihanamar0810/weather-app.git" target="_blank" rel="noopener noreferrer" class="project-link">
+      Lihat Repo GitHub &rarr;
+    </a>
+    <a href="https://wheaterforecast.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+      Lihat Live Demo &rarr;
+    </a>
+  </div>
+</div>
+
+    <div class="project-card">
+  <div class="project-thumb project-thumb--image">
+    <img src="filmsineas.png" alt="Tampilan halaman utama website Film Sineas">
+  </div>
+  <div class="project-body">
+    <h3>Film Sineas</h3>
+    <p>
+      Website penjelajah film yang menampilkan film trending, populer, dan yang sedang tayang dari TMDB API. Dilengkapi filter genre dan pengurutan di halaman Browse, pencarian judul, halaman detail dengan trailer, pemeran, dan film serupa, serta watchlist yang tersimpan di perangkat. Setiap halaman menangani kondisi loading, error, dan data kosong, dan tampil responsif di HP maupun desktop.
+    </p>
+    <div class="project-tags">
+      <span>React</span>
+      <span>Tailwind CSS</span>
+      <span>Vite</span>
+      <span>React Router</span>
+      <span>TMDB API</span>
+      <span>Context API</span>
+      <span>localStorage</span>
+    </div>
+    <a href="https://github.com/raihanamar0810/film-sineas" target="_blank" rel="noopener noreferrer" class="project-link">
+      Lihat Repo GitHub &rarr;
+    </a>
+    <a href="https://filmsineas.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+      Lihat Live Demo &rarr;
+    </a>
+  </div>
+</div>
+
+<div class="project-card">
+  <div class="project-thumb project-thumb--image">
+    <img src="studio-tembang.vercel.app_.png" alt="Tampilan halaman utama website Studio Tembang">
+  </div>
+  <div class="project-body">
+    <h3>Studio Tembang</h3>
+    <p>
+      Studio Tembang adalah website booking untuk studio musik, dibuat sebagai demo bagi pemilik studio, sekolah musik, dan komunitas band. Pengunjung memilih sesi latihan atau rekaman, melihat slot yang
+      masih kosong, mendapat harga otomatis, lalu mengirim pesanan terformat ke WhatsApp. Dibangun menggunakan Vite, Tailwind CSS, dan JavaScript murni.
+    </p>
+    <div class="project-tags">
+      <span>Vite</span>
+      <span>Tailwind CSS v4</span>
+      <span>Vanilla JavaScript</span>
+      <span>Booking System</span>
+      <span>WhatsApp</span>
+      <span>Responsive Design</span>
+    </div>
+    <a href="https://github.com/raihanamar0810/studio-tembang" target="_blank" rel="noopener noreferrer" class="project-link">
+      Lihat Repo GitHub &rarr;
+    </a>
+    <a href="https://studio-tembang.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+      Lihat Live Demo &rarr;
+    </a>
+  </div>
+</div>
+
+        <div class="project-card project-card--placeholder">
+          <div class="project-thumb project-thumb--empty">?</div>
+          <div class="project-body">
+            <h3>Project Berikutnya</h3>
+            <p>Slot ini menunggu project kamu selanjutnya. Terus belajar &amp; terus bangun!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact">
+    <div class="section-inner">
+      <p class="section-eyebrow">// Contact</p>
+      <h2 class="section-title">Mari Terhubung</h2>
+      <p class="contact-intro">
+        Terbuka untuk diskusi, kolaborasi, atau sekadar ngobrol soal coding.
+        Silakan hubungi saya lewat salah satu channel di bawah ini.
+      </p>
+
+      <div class="contact-grid">
+        <a href="https://wa.me/6281770281646" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">0817-7028-1646</span>
+        </a>
+
+        <a href="mailto:raihanamar345@gmail.com" class="contact-card">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">raihanamar345@gmail.com</span>
+        </a>
+
+        <a href="https://instagram.com/raihanamarr" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@raihanamarr</span>
+        </a>
+       
+        <a href="https://github.com/raihanamar0810" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">@raihanamar0810</span>
+        </a>
+      </div>
+  </section>
+  <footer class="footer">
+    <p>&copy; 2026 Muhammad Raihan Amar Ma'ruf</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
